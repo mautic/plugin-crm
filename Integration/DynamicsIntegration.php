@@ -710,7 +710,7 @@ final class DynamicsIntegration extends CrmAbstractIntegration
     /**
      * @param array<string, mixed> $params
      *
-     * @return mixed[]
+     * @return array{int, int, int}
      */
     public function pushLeads(array $params = []): array
     {

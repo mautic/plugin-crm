@@ -505,7 +505,7 @@ abstract class CrmAbstractIntegration extends AbstractIntegration
     /**
      * @param array<string, mixed> $params
      *
-     * @return array<int, string|null>
+     * @return array{string|null, string|null}
      */
     protected function getSyncTimeframeDates(array $params): array
     {

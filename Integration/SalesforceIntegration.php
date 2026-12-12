@@ -1795,7 +1795,7 @@ final class SalesforceIntegration extends CrmAbstractIntegration
     /**
      * @param array<string, mixed> $config
      *
-     * @return array<int, string|mixed[]>
+     * @return array{array<mixed>, string}
      */
     private function getRequiredFieldString(array $config, array $availableFields, string $object): array
     {
@@ -1891,7 +1891,7 @@ final class SalesforceIntegration extends CrmAbstractIntegration
     }
 
     /**
-     * @return array<int, int>
+     * @return array{int, int}
      */
     private function processCompositeResponse($response, int &$totalUpdated = 0, int &$totalCreated = 0, int &$totalErrored = 0): array
     {
